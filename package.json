@@ -1,0 +1,29 @@
+{
+  "name": "antigravity-rtl",
+  "displayName": "antigravity-rtl",
+  "description": "Adds RTL Hebrew support to Antigravity AI Chat",
+  "publisher": "talco",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "antigravity-rtl.toggle",
+        "title": "Antigravity RTL: Toggle Status"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "16.x"
+  }
+}
