@@ -1,8 +1,8 @@
 # Antigravity RTL Support
 
 [![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/talco.antigravity-rtl?style=flat-square&color=blue)](https://marketplace.visualstudio.com/items?itemName=talco.antigravity-rtl)
-[![License](https://img.shields.io/github/license/talco/antigravity-rtl?style=flat-square&color=green)](LICENSE)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/talco/antigravity-rtl)
+[![License](https://img.shields.io/github/license/talco318/antigravity-rtl?style=flat-square&color=green)](LICENSE)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/talco318/antigravity-rtl)
 
 A lightweight Visual Studio Code / Antigravity IDE extension designed specifically to patch and fix Right-to-Left (RTL) text rendering for **Hebrew** and **Arabic** within the built-in AI Chat interface.
 
