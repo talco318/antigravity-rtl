@@ -1,24 +1,45 @@
 {
   "name": "antigravity-rtl",
-  "displayName": "antigravity-rtl",
-  "description": "Adds RTL Hebrew support to Antigravity AI Chat",
+  "displayName": "Antigravity RTL Support",
+  "description": "Enables proper Right-to-Left (RTL) text rendering for Hebrew and Arabic inside the Antigravity IDE built-in AI Chat.",
   "publisher": "talco",
   "version": "0.0.1",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.80.0"
   },
   "categories": [
+    "Formatters",
     "Other"
+  ],
+  "keywords": [
+    "rtl",
+    "hebrew",
+    "arabic",
+    "right-to-left",
+    "antigravity",
+    "chat",
+    "he",
+    "ar"
   ],
   "activationEvents": [
     "*"
   ],
   "main": "./extension.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/talco/antigravity-rtl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/talco/antigravity-rtl/issues"
+  },
+  "homepage": "https://github.com/talco/antigravity-rtl#readme",
   "contributes": {
     "commands": [
       {
         "command": "antigravity-rtl.toggle",
-        "title": "Antigravity RTL: Toggle Status"
+        "title": "Antigravity RTL: Toggle Status",
+        "category": "Antigravity RTL"
       }
     ]
   },
